@@ -1,0 +1,8 @@
+RouteID,Start,End,Distance
+RT-101,Delhi,Mumbai,1400
+RT-102,Delhi,Agra,230
+RT-103,Mumbai,Pune,150
+RT-104,Chennai,Bangalore,350
+RT-105,Kolkata,Ranchi,400
+RT-106,Patna,Banaras,450
+RT-107,Patna,Rajgir,198

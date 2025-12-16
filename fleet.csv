@@ -1,0 +1,6 @@
+VehicleID,Type,ModelYear,Mileage,Capacity
+TRK-900,Truck,2024,12.0,5000
+TRK-101,Truck,2015,10.0,4500
+VAN-303,Van,2023,18.0,1000
+VAN-101,Van,2012,14.0,800
+TRK-555,Truck,2018,11.5,4800
